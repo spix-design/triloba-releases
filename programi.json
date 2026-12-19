@@ -128,37 +128,43 @@
       },
       "lastnosti": {
         "sl": [
-          "ploščice v štirih velikostih, barvne skupine, premikanje z vlečenjem",
-          "profili (npr. Delo, Kmetija, Doma) s svojimi ploščicami",
+          "ploščice v štirih velikostih in barvne skupine; ploščice in cele skupine premikaš z vlečenjem",
+          "meni spreminjaš v velikost z vlečenjem roba; skupine se prilagodijo širini (nastavljivo)",
+          "profili (npr. Delo, Doma) s svojimi ploščicami; dodaš jih z gumbom +",
+          "s Ctrl izbereš več ploščic in jim hkrati spremeniš velikost ali barvo",
           "ploščice za mape, spletne strani in skripte",
-          "iskanje po računalniku in NAS-u brez Binga, s kalkulatorjem in ukazi",
+          "iskanje po računalniku in NAS-u brez Binga, s kalkulatorjem in ukazi; program pripneš z enim klikom",
           "nedavno nameščeni programi in nedavne datoteke",
           "razširjen meni za izklop (tudi ponovni zagon v BIOS)",
           "samodejna varnostna kopija postavitve, tudi na NAS",
           "nastavitve Windows: polni meni ob desnem kliku, opravilna vrstica brez združevanja …",
-          "samodejne posodobitve, slovenščina in angleščina"
+          "samodejne posodobitve, Triloba Hub, slovenščina in angleščina"
         ],
         "en": [
-          "tiles in four sizes, coloured groups, drag and drop",
-          "profiles (e.g. Work, Farm, Home) with their own tiles",
+          "tiles in four sizes and coloured groups; drag tiles and whole groups to move them",
+          "resize the menu by dragging its edge; groups adapt to the width (adjustable)",
+          "profiles (e.g. Work, Home) with their own tiles; add one with the + button",
+          "Ctrl-select several tiles and resize or recolour them at once",
           "tiles for folders, web pages and scripts",
-          "search your PC and NAS without Bing, with calculator and commands",
+          "search your PC and NAS without Bing, with calculator and commands; pin an app in one click",
           "recently added apps and recent files",
           "extended power menu (incl. restart into BIOS)",
           "automatic layout backup, also to a NAS",
           "Windows tweaks: full right-click menu, uncombined taskbar buttons …",
-          "automatic updates, English and Slovenian"
+          "automatic updates, Triloba Hub, English and Slovenian"
         ],
         "de": [
-          "Kacheln in vier Größen, farbige Gruppen, Drag & Drop",
-          "Profile (z. B. Arbeit, Hof, Zuhause) mit eigenen Kacheln",
+          "Kacheln in vier Größen und farbige Gruppen; Kacheln und ganze Gruppen per Drag & Drop verschieben",
+          "Menügröße durch Ziehen am Rand ändern; Gruppen passen sich der Breite an (einstellbar)",
+          "Profile (z. B. Arbeit, Zuhause) mit eigenen Kacheln; neues Profil mit der +-Taste",
+          "mehrere Kacheln mit Strg auswählen und gleichzeitig Größe oder Farbe ändern",
           "Kacheln für Ordner, Webseiten und Skripte",
-          "Suche auf PC und NAS ohne Bing, mit Rechner und Befehlen",
+          "Suche auf PC und NAS ohne Bing, mit Rechner und Befehlen; App mit einem Klick anheften",
           "zuletzt installierte Apps und zuletzt verwendete Dateien",
           "erweitertes Ein/Aus-Menü (auch Neustart ins BIOS)",
           "automatische Sicherung des Layouts, auch auf ein NAS",
           "Windows-Einstellungen: vollständiges Kontextmenü, nicht gruppierte Taskleistenschaltflächen …",
-          "automatische Updates, Englisch und Slowenisch"
+          "automatische Updates, Triloba Hub, Englisch und Slowenisch"
         ]
       },
       "zahteve": {
