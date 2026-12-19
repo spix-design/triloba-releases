@@ -1,0 +1,138 @@
+{
+  "_navodilo": "Seznam programov za www.spix.si/programi. Vsak program: id, ime, opis {sl,en,de}, lastnosti {sl,en,de}, sistemi, zahteve, licenca, ikona (pot v tem repozitoriju), github_oznaka (predpona oznake izdaje, npr. 'windows-update-extender-v'), github_prenosna (ime prenosne .exe, neobvezno), druga.oznaka (napis za prenosno različico). Različico, datum, datoteke, velikost, SHA-256 in novosti stran prebere iz izdaj (Releases). Program brez objavljene izdaje se na strani ne prikaže.",
+  "programi": [
+    {
+      "id": "windows-update-extender",
+      "ime": "Triloba Windows Update Extender",
+      "novo": true,
+      "sistemi": [
+        "windows"
+      ],
+      "opis": {
+        "sl": "Ustavite samodejne posodobitve sistema Windows za teden, mesec ali do enega leta in jih nadaljujte z enim klikom, ko vam ustreza. Računalnik se ne bo več sam znova zagnal sredi dela.",
+        "en": "Pause automatic Windows updates for a week, a month or up to a year, and resume them with one click when it suits you. Your PC won't restart on its own in the middle of your work.",
+        "de": "Pausieren Sie automatische Windows-Updates für eine Woche, einen Monat oder bis zu einem Jahr und setzen Sie sie mit einem Klick fort, wenn es Ihnen passt. Ihr PC startet nicht mehr mitten in der Arbeit von selbst neu."
+      },
+      "lastnosti": {
+        "sl": [
+          "premor od 1 tedna do 1 leta ali do izbranega datuma",
+          "prepreči samodejni ponovni zagon",
+          "namestite samo posodobitve, ki jih želite (npr. samo varnostne)",
+          "točka obnovitve pred posodobitvami",
+          "če Windows premor odstrani, ga program samodejno vrne",
+          "storitev v ozadju – brez vprašanj za skrbniške pravice",
+          "obvestila Windows z gumbi",
+          "slovenščina in angleščina, temna in svetla tema"
+        ],
+        "en": [
+          "pause from 1 week to 1 year or until a chosen date",
+          "blocks automatic restarts",
+          "install only the updates you want (e.g. security only)",
+          "restore point before updates",
+          "if Windows removes the pause, it is put back automatically",
+          "background service – no administrator prompts",
+          "Windows notifications with buttons",
+          "Slovenian and English, dark and light theme"
+        ],
+        "de": [
+          "Pause von 1 Woche bis 1 Jahr oder bis zu einem gewählten Datum",
+          "verhindert automatische Neustarts",
+          "nur gewünschte Updates installieren (z. B. nur Sicherheitsupdates)",
+          "Wiederherstellungspunkt vor Updates",
+          "entfernt Windows die Pause, wird sie automatisch wiederhergestellt",
+          "Hintergrunddienst – keine Administrator-Abfragen",
+          "Windows-Benachrichtigungen mit Schaltflächen",
+          "Slowenisch und Englisch, dunkles und helles Design"
+        ]
+      },
+      "zahteve": {
+        "sl": "Windows 10 ali 11",
+        "en": "Windows 10 or 11",
+        "de": "Windows 10 oder 11"
+      },
+      "licenca": {
+        "sl": "Brezplačno",
+        "en": "Free",
+        "de": "Kostenlos"
+      },
+      "github_oznaka": "windows-update-extender-v",
+      "github_prenosna": "TrilobaUpdateExtender.exe",
+      "druga": {
+        "oznaka": {
+          "sl": "Prenosna različica (brez namestitve)",
+          "en": "Portable version (no install)",
+          "de": "Portable Version (ohne Installation)"
+        }
+      },
+      "ikona": "ikone/windows-update-extender.png"
+    },
+    {
+      "id": "triloba-start",
+      "ime": "Triloba Start",
+      "novo": true,
+      "sistemi": [
+        "windows"
+      ],
+      "opis": {
+        "sl": "Meni Start v slogu Windows 10 za Windows 11, s ploščicami, profili in hitrim iskanjem brez oglasov. Ob prvem zagonu sam prevzame programe, pripete v meniju Start Windows 11.",
+        "en": "A Windows 10-style Start menu for Windows 11, with tiles, profiles and fast ad-free search. On first start it takes over the apps pinned in the Windows 11 Start menu.",
+        "de": "Ein Startmenü im Stil von Windows 10 für Windows 11, mit Kacheln, Profilen und schneller werbefreier Suche. Beim ersten Start übernimmt es die im Windows-11-Startmenü angehefteten Apps."
+      },
+      "lastnosti": {
+        "sl": [
+          "ploščice v štirih velikostih, barvne skupine, premikanje z vlečenjem",
+          "profili (npr. Delo, Kmetija, Doma) s svojimi ploščicami",
+          "ploščice za mape, spletne strani in skripte",
+          "iskanje po računalniku in NAS-u brez Binga, s kalkulatorjem in ukazi",
+          "nedavno nameščeni programi in nedavne datoteke",
+          "razširjen meni za izklop (tudi ponovni zagon v BIOS)",
+          "samodejna varnostna kopija postavitve, tudi na NAS",
+          "nastavitve Windows: polni meni ob desnem kliku, opravilna vrstica brez združevanja …",
+          "samodejne posodobitve, slovenščina in angleščina"
+        ],
+        "en": [
+          "tiles in four sizes, coloured groups, drag and drop",
+          "profiles (e.g. Work, Farm, Home) with their own tiles",
+          "tiles for folders, web pages and scripts",
+          "search your PC and NAS without Bing, with calculator and commands",
+          "recently added apps and recent files",
+          "extended power menu (incl. restart into BIOS)",
+          "automatic layout backup, also to a NAS",
+          "Windows tweaks: full right-click menu, uncombined taskbar buttons …",
+          "automatic updates, English and Slovenian"
+        ],
+        "de": [
+          "Kacheln in vier Größen, farbige Gruppen, Drag & Drop",
+          "Profile (z. B. Arbeit, Hof, Zuhause) mit eigenen Kacheln",
+          "Kacheln für Ordner, Webseiten und Skripte",
+          "Suche auf PC und NAS ohne Bing, mit Rechner und Befehlen",
+          "zuletzt installierte Apps und zuletzt verwendete Dateien",
+          "erweitertes Ein/Aus-Menü (auch Neustart ins BIOS)",
+          "automatische Sicherung des Layouts, auch auf ein NAS",
+          "Windows-Einstellungen: vollständiges Kontextmenü, nicht gruppierte Taskleistenschaltflächen …",
+          "automatische Updates, Englisch und Slowenisch"
+        ]
+      },
+      "zahteve": {
+        "sl": "Windows 11 (deluje tudi z Windows 10)",
+        "en": "Windows 11 (also works on Windows 10)",
+        "de": "Windows 11 (läuft auch unter Windows 10)"
+      },
+      "licenca": {
+        "sl": "Brezplačno",
+        "en": "Free",
+        "de": "Kostenlos"
+      },
+      "ikona": "ikone/triloba-start.png",
+      "github_oznaka": "triloba-start-v",
+      "github_prenosna": "TrilobaStart.exe",
+      "druga": {
+        "oznaka": {
+          "sl": "Prenosna različica (brez namestitve)",
+          "en": "Portable version (no install)",
+          "de": "Portable Version (ohne Installation)"
+        }
+      }
+    }
+  ]
+}
