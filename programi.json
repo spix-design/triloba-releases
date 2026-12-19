@@ -133,6 +133,65 @@
           "de": "Portable Version (ohne Installation)"
         }
       }
+    },
+    {
+      "id": "triloba-hub",
+      "ime": "Triloba Hub",
+      "novo": true,
+      "sistemi": [
+        "windows"
+      ],
+      "opis": {
+        "sl": "Ena ikona v opravilni vrstici za vse programe Triloba. Pokaže tvoje programe, jih vklaplja in izklaplja ter z enim klikom namesti druge programe Triloba.",
+        "en": "One tray icon for all Triloba programs. It shows your programs, switches them on and off, and installs other Triloba programs with one click.",
+        "de": "Ein Tray-Symbol für alle Triloba-Programme. Es zeigt Ihre Programme, schaltet sie ein und aus und installiert weitere Triloba-Programme mit einem Klick."
+      },
+      "lastnosti": {
+        "sl": [
+          "ena ikona namesto več ikon v opravilni vrstici",
+          "okno s tvojimi programi: stikalo vklop/izklop, odpri, meni programa",
+          "namestitev drugih programov Triloba z enim klikom (preverjeno s SHA-256)",
+          "ob zagonu Windows zažene tvoje programe Triloba",
+          "namesti se s programi in odstrani z zadnjim",
+          "slovenščina in angleščina"
+        ],
+        "en": [
+          "one icon instead of many in the taskbar tray",
+          "window with your programs: on/off switch, open, program menu",
+          "install other Triloba programs with one click (checked with SHA-256)",
+          "starts your Triloba programs with Windows",
+          "installed with the programs, removed with the last one",
+          "English and Slovenian"
+        ],
+        "de": [
+          "ein Symbol statt vieler im Infobereich",
+          "Fenster mit Ihren Programmen: Ein/Aus-Schalter, Öffnen, Programmmenü",
+          "weitere Triloba-Programme mit einem Klick installieren (mit SHA-256 geprüft)",
+          "startet Ihre Triloba-Programme mit Windows",
+          "wird mit den Programmen installiert und mit dem letzten entfernt",
+          "Englisch und Slowenisch"
+        ]
+      },
+      "zahteve": {
+        "sl": "Windows 10 ali 11",
+        "en": "Windows 10 or 11",
+        "de": "Windows 10 oder 11"
+      },
+      "licenca": {
+        "sl": "Brezplačno",
+        "en": "Free",
+        "de": "Kostenlos"
+      },
+      "ikona": "ikone/triloba-hub.png",
+      "github_oznaka": "triloba-hub-v",
+      "github_prenosna": "TrilobaHub.exe",
+      "druga": {
+        "oznaka": {
+          "sl": "Prenosna različica (brez namestitve)",
+          "en": "Portable version (no install)",
+          "de": "Portable Version (ohne Installation)"
+        }
+      }
     }
   ]
 }
