@@ -1,0 +1,40 @@
+# Runs in spix-design/triloba-releases. When a new build arrives in incoming/,
+# it publishes it as a GitHub Release (by github-actions) and clears incoming/.
+name: Publish
+
+on:
+  push:
+    branches: [main]
+    paths: ['incoming/**']
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Create releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          shopt -s nullglob
+          for d in incoming/*/; do
+            tag=$(basename "$d")
+            title=$(head -n1 "$d/title.txt")
+            if gh release view "$tag" >/dev/null 2>&1; then
+              echo "$tag already published"
+            else
+              gh release create "$tag" "$d"*.exe --title "$title" --notes-file "$d/notes.md"
+            fi
+          done
+
+      - name: Clear incoming
+        run: |
+          git config user.name "SPIX Design"
+          git config user.email "noreply@spix.si"
+          git rm -rq incoming
+          git commit -m "Published"
+          git push
