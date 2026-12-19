@@ -90,7 +90,21 @@
             "de": "Taskleistenmenü und Warnung vor Ende der Pause"
           }
         }
-      ]
+      ],
+      "seo": {
+        "sl": {
+          "naslov": "Ustavi posodobitve Windows 10 in 11 do 1 leta – brezplačno",
+          "opis": "Brezplačen program, ki ustavi samodejne posodobitve Windows 10 in 11 za teden, mesec ali do enega leta. Brez nenadnih ponovnih zagonov, izberete lahko samo varnostne posodobitve."
+        },
+        "en": {
+          "naslov": "Pause Windows 10 & 11 Updates for up to a Year – Free Tool",
+          "opis": "Free tool to pause, delay or stop automatic Windows 10 and 11 updates for a week, a month or up to a year. No surprise restarts, install only the updates you want."
+        },
+        "de": {
+          "naslov": "Windows 10 & 11 Updates bis zu 1 Jahr pausieren – kostenlos",
+          "opis": "Kostenloses Tool, um automatische Windows 10- und 11-Updates für eine Woche, einen Monat oder bis zu einem Jahr zu pausieren. Keine ungewollten Neustarts, nur gewünschte Updates installieren."
+        }
+      }
     },
     {
       "id": "triloba-start",
@@ -192,7 +206,21 @@
             "de": "Automatische Updates"
           }
         }
-      ]
+      ],
+      "seo": {
+        "sl": {
+          "naslov": "Meni Start Windows 10 za Windows 11 – Triloba Start, brezplačno",
+          "opis": "Brezplačen klasični meni Start v slogu Windows 10 za Windows 11: ploščice, profili in hitro iskanje brez Binga in oglasov."
+        },
+        "en": {
+          "naslov": "Windows 10 Start Menu for Windows 11 – Triloba Start (Free)",
+          "opis": "Free classic Windows 10-style Start menu for Windows 11 with live-style tiles, profiles and fast search without Bing or ads. A free Start11 / Open-Shell alternative."
+        },
+        "de": {
+          "naslov": "Windows 10 Startmenü für Windows 11 – Triloba Start (kostenlos)",
+          "opis": "Kostenloses klassisches Startmenü im Windows-10-Stil für Windows 11: Kacheln, Profile und schnelle Suche ohne Bing und Werbung."
+        }
+      }
     },
     {
       "id": "triloba-hub",
@@ -285,7 +313,21 @@
             "de": "Ein Symbol im Infobereich mit einem Menü für alle Programme"
           }
         }
-      ]
+      ],
+      "seo": {
+        "sl": {
+          "naslov": "Triloba Hub – vsi programi Triloba na enem mestu",
+          "opis": "Ena ikona v opravilni vrstici za vse programe Triloba: zažene jih, pokaže posodobitve in namesti nove programe."
+        },
+        "en": {
+          "naslov": "Triloba Hub – all Triloba apps in one tray icon",
+          "opis": "One tray icon for all Triloba apps: launch them, see available updates and install new Triloba tools for Windows."
+        },
+        "de": {
+          "naslov": "Triloba Hub – alle Triloba-Programme in einem Tray-Symbol",
+          "opis": "Ein Symbol in der Taskleiste für alle Triloba-Programme: starten, Updates sehen und neue Triloba-Tools installieren."
+        }
+      }
     }
   ]
 }
