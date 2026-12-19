@@ -251,7 +251,41 @@
           "en": "Portable version (no install)",
           "de": "Portable Version (ohne Installation)"
         }
-      }
+      },
+      "slike": [
+        {
+          "src": "slike/triloba-hub/1-okno.png",
+          "opis": {
+            "sl": "Okno Huba: tvoji programi Triloba s stikalom, različico in menijem",
+            "en": "The Hub window: your Triloba programs with a switch, version and menu",
+            "de": "Das Hub-Fenster: deine Triloba-Programme mit Schalter, Version und Menü"
+          }
+        },
+        {
+          "src": "slike/triloba-hub/2-posodobitve.png",
+          "opis": {
+            "sl": "Posodobitve se namestijo kar v Hubu, z napredkom",
+            "en": "Updates install right in the Hub, with progress",
+            "de": "Updates werden direkt im Hub installiert, mit Fortschritt"
+          }
+        },
+        {
+          "src": "slike/triloba-hub/3-drugi-programi.png",
+          "opis": {
+            "sl": "Druge programe Triloba namestiš z enim klikom",
+            "en": "Install other Triloba programs with one click",
+            "de": "Weitere Triloba-Programme mit einem Klick installieren"
+          }
+        },
+        {
+          "src": "slike/triloba-hub/4-meni.png",
+          "opis": {
+            "sl": "Ena ikona v opravilni vrstici z menijem vseh programov",
+            "en": "One tray icon with a menu for all programs",
+            "de": "Ein Symbol im Infobereich mit einem Menü für alle Programme"
+          }
+        }
+      ]
     }
   ]
 }
