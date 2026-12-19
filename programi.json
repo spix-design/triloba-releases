@@ -64,7 +64,33 @@
           "de": "Portable Version (ohne Installation)"
         }
       },
-      "ikona": "ikone/windows-update-extender.png"
+      "ikona": "ikone/windows-update-extender.png",
+      "slike": [
+        {
+          "src": "slike/windows-update-extender/1-glavno-okno.png",
+          "opis": {
+            "sl": "Glavno okno – temni in svetli videz",
+            "en": "Main window – dark and light theme",
+            "de": "Hauptfenster – dunkles und helles Design"
+          }
+        },
+        {
+          "src": "slike/windows-update-extender/2-izbira-posodobitev.png",
+          "opis": {
+            "sl": "Izbira posodobitev (npr. samo varnostne)",
+            "en": "Choose updates (e.g. security only)",
+            "de": "Updates auswählen (z. B. nur Sicherheitsupdates)"
+          }
+        },
+        {
+          "src": "slike/windows-update-extender/3-opozorilo-in-meni.png",
+          "opis": {
+            "sl": "Meni v sistemski vrstici in opozorilo pred koncem premora",
+            "en": "Tray menu and warning before the pause ends",
+            "de": "Taskleistenmenü und Warnung vor Ende der Pause"
+          }
+        }
+      ]
     },
     {
       "id": "triloba-start",
