@@ -9,13 +9,13 @@
         "windows"
       ],
       "opis": {
-        "sl": "Ustavite samodejne posodobitve sistema Windows za teden, mesec ali do enega leta in jih nadaljujte z enim klikom, ko vam ustreza. Računalnik se ne bo več sam znova zagnal sredi dela.",
-        "en": "Pause automatic Windows updates for a week, a month or up to a year, and resume them with one click when it suits you. Your PC won't restart on its own in the middle of your work.",
-        "de": "Pausieren Sie automatische Windows-Updates für eine Woche, einen Monat oder bis zu einem Jahr und setzen Sie sie mit einem Klick fort, wenn es Ihnen passt. Ihr PC startet nicht mehr mitten in der Arbeit von selbst neu."
+        "sl": "Ustavite samodejne posodobitve sistema Windows za teden, mesec, eno leto ali po želji brez časovne omejitve in jih nadaljujte z enim klikom, ko vam ustreza. Računalnik se ne bo več sam znova zagnal sredi dela.",
+        "en": "Pause automatic Windows updates for a week, a month, a year or, if you really want, with no time limit, and resume them with one click when it suits you. Your PC won't restart on its own in the middle of your work.",
+        "de": "Pausieren Sie automatische Windows-Updates für eine Woche, einen Monat, ein Jahr oder auf Wunsch ohne Zeitlimit und setzen Sie sie mit einem Klick fort, wenn es Ihnen passt. Ihr PC startet nicht mehr mitten in der Arbeit von selbst neu."
       },
       "lastnosti": {
         "sl": [
-          "premor od 1 tedna do 1 leta ali do izbranega datuma",
+          "premor od 1 tedna do 1 leta, do izbranega datuma ali brez časovne omejitve (z opozorilom, da ni priporočljivo)",
           "prepreči samodejni ponovni zagon",
           "namestite samo posodobitve, ki jih želite (npr. samo varnostne)",
           "točka obnovitve pred posodobitvami",
@@ -25,7 +25,7 @@
           "slovenščina in angleščina, temna in svetla tema"
         ],
         "en": [
-          "pause from 1 week to 1 year or until a chosen date",
+          "pause from 1 week to 1 year, until a chosen date or with no time limit (with a warning that it isn't recommended)",
           "blocks automatic restarts",
           "install only the updates you want (e.g. security only)",
           "restore point before updates",
@@ -35,7 +35,7 @@
           "Slovenian and English, dark and light theme"
         ],
         "de": [
-          "Pause von 1 Woche bis 1 Jahr oder bis zu einem gewählten Datum",
+          "Pause von 1 Woche bis 1 Jahr, bis zu einem gewählten Datum oder ohne Zeitlimit (mit Hinweis, dass dies nicht empfohlen wird)",
           "verhindert automatische Neustarts",
           "nur gewünschte Updates installieren (z. B. nur Sicherheitsupdates)",
           "Wiederherstellungspunkt vor Updates",
@@ -88,6 +88,14 @@
             "sl": "Meni v sistemski vrstici in opozorilo pred koncem premora",
             "en": "Tray menu and warning before the pause ends",
             "de": "Taskleistenmenü und Warnung vor Ende der Pause"
+          }
+        },
+        {
+          "src": "slike/windows-update-extender/4-brez-omejitve.png",
+          "opis": {
+            "sl": "Premor brez časovne omejitve – z opozorilom",
+            "en": "Pause with no time limit – with a warning",
+            "de": "Pause ohne Zeitlimit – mit Warnhinweis"
           }
         }
       ],
