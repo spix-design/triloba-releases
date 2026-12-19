@@ -158,7 +158,41 @@
           "en": "Portable version (no install)",
           "de": "Portable Version (ohne Installation)"
         }
-      }
+      },
+      "slike": [
+        {
+          "src": "slike/triloba-start/1-meni-start.png",
+          "opis": {
+            "sl": "Meni Start s ploščicami, nedavno dodanimi programi in datotekami",
+            "en": "Start menu with tiles, recently added apps and recent files",
+            "de": "Startmenü mit Kacheln, zuletzt hinzugefügten Apps und Dateien"
+          }
+        },
+        {
+          "src": "slike/triloba-start/2-iskanje.png",
+          "opis": {
+            "sl": "Iskanje programov, ukazov in nastavitev",
+            "en": "Search for apps, commands and settings",
+            "de": "Suche nach Apps, Befehlen und Einstellungen"
+          }
+        },
+        {
+          "src": "slike/triloba-start/3-nastavitve.png",
+          "opis": {
+            "sl": "Nastavitve",
+            "en": "Settings",
+            "de": "Einstellungen"
+          }
+        },
+        {
+          "src": "slike/triloba-start/4-posodobitev.png",
+          "opis": {
+            "sl": "Samodejne posodobitve",
+            "en": "Automatic updates",
+            "de": "Automatische Updates"
+          }
+        }
+      ]
     },
     {
       "id": "triloba-hub",
