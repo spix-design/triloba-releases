@@ -365,31 +365,34 @@
         "sl": [
           "ob prvem zagonu sam razvrsti vse ikone v skupine (Pisarna, Oblikovanje, Splet, Razvoj, Igre, Dokumenti, Slike …)",
           "trije videzi: klasične skupine, zložljive skupine in kupčki; vsaka skupina ima lahko svoj videz",
-          "skupine premikaš za naslovno vrstico in jim spreminjaš velikost na robu; poravnava na mrežo in zaklepanje položajev",
-          "ikone vlečeš iz skupine v skupino; program si zapomni, kam spada posamezna ikona",
-          "nove ikone na namizju gredo same v pravo skupino; lastna pravila po imenu, končnici, založniku ali poti",
-          "preimenovanje, barva in nove skupine z desnim klikom; tudi Koš in Ta računalnik",
-          "nobena datoteka se ne premakne ali izbriše – razvrščanje lahko kadar koli razveljaviš",
+          "nastavljiva prosojnost, zameglitev, velikost ikon in pisave, zaobljeni robovi, obroba in senca – tudi za vsako skupino posebej",
+          "skupine ostanejo vidne ob »Minimize all« in »Show desktop«; dvoklik na prazno namizje jih skrije ali pokaže",
+          "bližnjica Win+Shift+D pokaže skupine nad vsemi okni z iskanjem po ikonah",
+          "skupina lahko prikazuje poljubno mapo, npr. Prenosi; razvrščanje po imenu, vrsti ali datumu",
+          "ikone vlečeš iz skupine v skupino; nove ikone gredo same v pravo skupino; lastna pravila",
+          "varnostne kopije postavitve, ločena postavitev za vsak zaslon; nobena datoteka se ne premakne",
           "vedno temen videz, Triloba Hub, samodejne posodobitve, slovenščina in angleščina"
         ],
         "en": [
           "on first start it sorts all icons into groups by itself (Office, Design, Web, Development, Games, Documents, Pictures …)",
           "three styles: classic groups, collapsible groups and stacks; each group can have its own style",
-          "move groups by their title bar and resize them at the edge; snap to grid and lock positions",
-          "drag icons from one group to another; it remembers where each icon belongs",
-          "new icons on the desktop go into the right group by themselves; your own rules by name, extension, publisher or path",
-          "rename, recolour and add groups with a right-click; Recycle Bin and This PC too",
-          "no file is ever moved or deleted – you can undo the sorting at any time",
+          "adjustable opacity, blur, icon and text size, rounded corners, border and shadow – also for each group",
+          "groups stay visible on “Minimize all” and “Show desktop”; double-click the empty desktop to hide or show them",
+          "Win+Shift+D shows the groups over all windows with a search for icons",
+          "a group can show any folder, e.g. Downloads; sort by name, type or date",
+          "drag icons from group to group; new icons go into the right group by themselves; your own rules",
+          "layout backups, a separate layout for each screen setup; no file is ever moved",
           "always dark, Triloba Hub, automatic updates, English and Slovenian"
         ],
         "de": [
           "sortiert beim ersten Start alle Symbole selbstständig in Gruppen (Office, Design, Web, Entwicklung, Spiele, Dokumente, Bilder …)",
           "drei Stile: klassische Gruppen, einklappbare Gruppen und Stapel; jede Gruppe kann ihren eigenen Stil haben",
-          "Gruppen an der Titelleiste verschieben und am Rand in der Größe ändern; Raster und Positionen sperren",
-          "Symbole von einer Gruppe in eine andere ziehen; das Programm merkt sich, wohin jedes Symbol gehört",
-          "neue Symbole auf dem Desktop landen von selbst in der richtigen Gruppe; eigene Regeln nach Name, Endung, Hersteller oder Pfad",
-          "Gruppen per Rechtsklick umbenennen, einfärben und hinzufügen; auch Papierkorb und Dieser PC",
-          "keine Datei wird verschoben oder gelöscht – die Sortierung lässt sich jederzeit rückgängig machen",
+          "einstellbare Transparenz, Unschärfe, Symbol- und Schriftgröße, abgerundete Ecken, Rahmen und Schatten – auch pro Gruppe",
+          "Gruppen bleiben bei „Alle minimieren“ und „Desktop anzeigen“ sichtbar; Doppelklick auf den leeren Desktop blendet sie aus oder ein",
+          "Win+Shift+D zeigt die Gruppen über allen Fenstern mit Symbolsuche",
+          "eine Gruppe kann einen beliebigen Ordner zeigen, z. B. Downloads; Sortierung nach Name, Typ oder Datum",
+          "Symbole zwischen Gruppen ziehen; neue Symbole landen von selbst in der richtigen Gruppe; eigene Regeln",
+          "Sicherungen des Layouts, eigenes Layout pro Bildschirm-Setup; keine Datei wird verschoben",
           "immer dunkel, Triloba Hub, automatische Updates, Englisch und Slowenisch"
         ]
       },
@@ -447,26 +450,26 @@
           }
         },
         {
-          "src": "slike/triloba-desktop/5-nastavitve.png",
+          "src": "slike/triloba-desktop/5-videz.png",
           "opis": {
-            "sl": "Nastavitve",
-            "en": "Settings",
-            "de": "Einstellungen"
+            "sl": "Nastavitve videza",
+            "en": "Appearance settings",
+            "de": "Darstellung"
           }
         }
       ],
       "seo": {
         "sl": {
           "naslov": "Urejanje ikon na namizju Windows – brezplačen program",
-          "opis": "Brezplačen program, ki sam razvrsti ikone na namizju Windows 10 in 11 v skupine. Urejeno namizje brez nereda – brezplačna alternativa za Fences."
+          "opis": "Brezplačen program za Windows 10 in 11: sam razvrsti ikone na namizju v prosojne skupine ali kupčke. Brezplačna alternativa za Fences."
         },
         "en": {
           "naslov": "Organize Windows Desktop Icons – Free Fences Alternative",
-          "opis": "Free desktop organizer that automatically sorts your Windows desktop icons into groups, collapsible fences or stacks. A free Stardock Fences alternative."
+          "opis": "Free desktop organizer for Windows 10 & 11: auto-sorts desktop icons into transparent groups, fences or stacks. A free Stardock Fences alternative."
         },
         "de": {
           "naslov": "Desktop-Symbole in Windows 11 & 10 ordnen – kostenlos",
-          "opis": "Kostenloser Desktop-Organizer: sortiert Desktop-Symbole in Windows 10 und 11 automatisch in Gruppen, Klappleisten oder Stapel. Gratis Fences-Alternative."
+          "opis": "Kostenloser Desktop-Organizer für Windows 10 & 11: sortiert Desktop-Symbole automatisch in transparente Gruppen oder Stapel. Fences-Alternative."
         }
       }
     }
