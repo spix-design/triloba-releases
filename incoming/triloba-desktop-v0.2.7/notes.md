@@ -1,5 +1,0 @@
-- New program icon
-- Nova ikona programa
-
-SHA256: a88c35d94df65d313b022f84dfb70145e9432b53562e84f5a61930a91508e967
-SHA256 portable: 6feec11f28e07da01bdb977c46929a717f0938f0e7d80edac9b4e03f57356649
