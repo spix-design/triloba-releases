@@ -252,6 +252,7 @@
         "sl": [
           "ena ikona namesto več ikon v opravilni vrstici",
           "okno s tvojimi programi: stikalo vklop/izklop, odpri, meni programa",
+          "varnostne kopije nastavitev vseh programov Triloba na tvoj Google Drive (vsak dan samodejno) in obnova na drugem računalniku",
           "samodejno preverja posodobitve in jih namesti kar v Hubu, z napredkom",
           "pri vsakem programu pokaže nameščeno različico",
           "namestitev drugih programov Triloba z enim klikom (preverjeno s SHA-256)",
@@ -262,6 +263,7 @@
         "en": [
           "one icon instead of many in the taskbar tray",
           "window with your programs: on/off switch, open, program menu",
+          "backups of the settings of all Triloba programs to your Google Drive (automatically every day) and restore on another computer",
           "checks for updates automatically and installs them right in the Hub, with progress",
           "shows the installed version of each program",
           "install other Triloba programs with one click (checked with SHA-256)",
@@ -272,6 +274,7 @@
         "de": [
           "ein Symbol statt vieler im Infobereich",
           "Fenster mit Ihren Programmen: Ein/Aus-Schalter, Öffnen, Programmmenü",
+          "Sicherung der Einstellungen aller Triloba-Programme in Ihrem Google Drive (automatisch täglich) und Wiederherstellung auf einem anderen PC",
           "sucht automatisch nach Updates und installiert sie direkt im Hub, mit Fortschritt",
           "zeigt die installierte Version jedes Programms",
           "weitere Triloba-Programme mit einem Klick installieren (mit SHA-256 geprüft)",
@@ -336,16 +339,16 @@
       ],
       "seo": {
         "sl": {
-          "naslov": "Ena ikona v opravilni vrstici za vse programe – brezplačno",
-          "opis": "Brezplačen Triloba Hub za Windows 10 in 11: manj ikon v opravilni vrstici, vklop programov ob zagonu, samodejne posodobitve in namestitev z enim klikom."
+          "naslov": "Vsi programi v eni ikoni + varnostna kopija na Google Drive",
+          "opis": "Brezplačen Triloba Hub za Windows 10 in 11: ena ikona v opravilni vrstici, samodejne posodobitve in varnostna kopija nastavitev na Google Drive."
         },
         "en": {
-          "naslov": "One Tray Icon for All Your Apps – Free for Windows 10 & 11",
-          "opis": "Free system tray hub for Windows 10 & 11: fewer tray icons, turn startup apps on or off, automatic updates and one-click install of free Triloba tools."
+          "naslov": "One Tray Icon for All Apps + Google Drive Settings Backup",
+          "opis": "Free tray hub for Windows 10 & 11: fewer tray icons, automatic updates, and back up app settings to Google Drive to restore them on a new PC."
         },
         "de": {
-          "naslov": "Ein Taskleisten-Symbol für alle Apps – kostenlos, Windows 11",
-          "opis": "Kostenloser Tray-Hub für Windows 10 und 11: weniger Symbole im Infobereich, Autostart-Apps ein-/ausschalten, automatische Updates, Installation per Klick."
+          "naslov": "Ein Tray-Symbol für alle Apps + Backup in Google Drive",
+          "opis": "Kostenloser Tray-Hub für Windows 10/11: weniger Symbole, automatische Updates und Sicherung der Einstellungen in Google Drive für einen neuen PC."
         }
       }
     },
