@@ -475,6 +475,122 @@
           "opis": "Kostenloser Desktop-Organizer für Windows 10 & 11: sortiert Desktop-Symbole automatisch in transparente Gruppen oder Stapel. Fences-Alternative."
         }
       }
+    },
+    {
+      "id": "triloba-drop",
+      "ime": "Triloba Drop for Windows",
+      "novo": true,
+      "sistemi": [
+        "windows"
+      ],
+      "opis": {
+        "sl": "Začasna polica za vlečenje datotek. Med vlečenjem pomigaj z miško in ob kazalcu se odpre polica: zberi datoteke z več mest in jih nato spusti, kamor spadajo, vse naenkrat.",
+        "en": "A temporary shelf for drag and drop. Shake the mouse while dragging and a shelf opens next to the cursor: gather files from several places, then drop them where they belong, all at once.",
+        "de": "Eine temporäre Ablage für Drag & Drop. Schütteln Sie beim Ziehen die Maus, und neben dem Mauszeiger öffnet sich eine Ablage: Dateien von mehreren Orten sammeln und dann alle auf einmal ablegen."
+      },
+      "lastnosti": {
+        "sl": [
+          "polica se odpre, ko med vlečenjem pomigaš z miško ali pritisneš Shift (nastavljivo)",
+          "sprejme datoteke, mape, slike iz brskalnika, besedilo in povezave",
+          "povleci ven vse naenkrat ali le izbrane, s seznamom in predogledom (Space)",
+          "takojšnje akcije: spusti na ZIP, Kopiraj v …, Pomanjšaj sliko … in se izvede takoj",
+          "akcije na polici: ZIP, kopiraj ali premakni v mapo, pomanjšaj in pretvori slike, kopiraj poti",
+          "do 3 lastne mape za kopiranje z enim spustom",
+          "več polic hkrati, ime in barva police, pripete in nedavne police",
+          "pripenjanje ob rob zaslona, bližnjice na tipkovnici, polica iz odložišča",
+          "ne odpira se v igrah in izbranih programih; temni in svetli videz, slovenščina in angleščina"
+        ],
+        "en": [
+          "a shelf opens when you shake the mouse or press Shift while dragging (adjustable)",
+          "takes files, folders, images from the browser, text and links",
+          "drag everything out at once or only the chosen items, with a list and preview (Space)",
+          "instant actions: drop on ZIP, Copy to…, Resize images… and it runs at once",
+          "shelf actions: ZIP, copy or move to a folder, resize and convert images, copy paths",
+          "up to 3 favourite folders to copy into with one drop",
+          "several shelves at once, shelf name and colour, pinned and recent shelves",
+          "dock at the screen edge, keyboard shortcuts, shelf from the clipboard",
+          "stays out of games and chosen programs; dark and light look, English and Slovenian"
+        ],
+        "de": [
+          "eine Ablage öffnet sich, wenn Sie beim Ziehen die Maus schütteln oder Umschalt drücken (einstellbar)",
+          "nimmt Dateien, Ordner, Bilder aus dem Browser, Text und Links auf",
+          "alles auf einmal oder nur ausgewählte Elemente herausziehen, mit Liste und Vorschau (Leertaste)",
+          "Sofortaktionen: auf ZIP, Kopieren nach…, Bilder verkleinern… ablegen und sofort ausführen",
+          "Aktionen in der Ablage: ZIP, in Ordner kopieren oder verschieben, Bilder verkleinern und umwandeln, Pfade kopieren",
+          "bis zu 3 Lieblingsordner zum Kopieren mit einem Ablegen",
+          "mehrere Ablagen gleichzeitig, Name und Farbe, angeheftete und zuletzt verwendete Ablagen",
+          "am Bildschirmrand andocken, Tastenkürzel, Ablage aus der Zwischenablage",
+          "bleibt in Spielen und gewählten Programmen aus; dunkles und helles Design, Englisch und Slowenisch"
+        ]
+      },
+      "zahteve": {
+        "sl": "Windows 10 ali 11",
+        "en": "Windows 10 or 11",
+        "de": "Windows 10 oder 11"
+      },
+      "licenca": {
+        "sl": "Brezplačno",
+        "en": "Free",
+        "de": "Kostenlos"
+      },
+      "ikona": "ikone/triloba-drop.png",
+      "github_oznaka": "triloba-drop-v",
+      "github_prenosna": "TrilobaDrop.exe",
+      "druga": {
+        "oznaka": {
+          "sl": "Prenosna različica (brez namestitve)",
+          "en": "Portable version (no install)",
+          "de": "Portable Version (ohne Installation)"
+        }
+      },
+      "slike": [
+        {
+          "src": "slike/triloba-drop/1-polica.png",
+          "opis": {
+            "sl": "Polica se odpre med vlečenjem",
+            "en": "A shelf opens while you drag",
+            "de": "Eine Ablage öffnet sich beim Ziehen"
+          }
+        },
+        {
+          "src": "slike/triloba-drop/2-akcije-in-seznam.png",
+          "opis": {
+            "sl": "Takojšnje akcije in seznam na polici",
+            "en": "Instant actions and the shelf list",
+            "de": "Sofortaktionen und Liste der Ablage"
+          }
+        },
+        {
+          "src": "slike/triloba-drop/3-nastavitve.png",
+          "opis": {
+            "sl": "Nastavitve",
+            "en": "Settings",
+            "de": "Einstellungen"
+          }
+        },
+        {
+          "src": "slike/triloba-drop/4-svetli-videz.png",
+          "opis": {
+            "sl": "Svetli videz",
+            "en": "Light look",
+            "de": "Helles Design"
+          }
+        }
+      ],
+      "seo": {
+        "sl": {
+          "naslov": "Polica za vlečenje datotek za Windows – brezplačno",
+          "opis": "Brezplačna polica za povleci in spusti v Windows 10 in 11: med vlečenjem pomigaj z miško, zberi datoteke z več map in jih premakni ali kopiraj naenkrat."
+        },
+        "en": {
+          "naslov": "Dropover Alternative for Windows – Free Drag & Drop Shelf",
+          "opis": "Free drag and drop shelf for Windows 10 & 11, like Dropover and Yoink on Mac: shake the mouse while dragging, collect files and drop them all at once."
+        },
+        "de": {
+          "naslov": "Drag-and-Drop-Ablage für Windows 10 & 11 – kostenlos",
+          "opis": "Kostenlose Drag-and-Drop-Ablage für Windows, wie Dropover auf dem Mac: Maus beim Ziehen schütteln, Dateien sammeln und alle auf einmal ablegen."
+        }
+      }
     }
   ]
 }
