@@ -484,7 +484,7 @@
         "windows"
       ],
       "opis": {
-        "sl": "Začasna polica za vlečenje datotek. Med vlečenjem pomigaj z miško in ob kazalcu se odpre polica: zberi datoteke z več mest in jih nato spusti, kamor spadajo, vse naenkrat.",
+        "sl": "Začasna polica za vlečenje in odlaganje datotek (drag & drop). Med vlečenjem pomigaj z miško in ob kazalcu se odpre polica: zberi datoteke z več mest in jih nato spusti, kamor spadajo, vse naenkrat.",
         "en": "A temporary shelf for drag and drop. Shake the mouse while dragging and a shelf opens next to the cursor: gather files from several places, then drop them where they belong, all at once.",
         "de": "Eine temporäre Ablage für Drag & Drop. Schütteln Sie beim Ziehen die Maus, und neben dem Mauszeiger öffnet sich eine Ablage: Dateien von mehreren Orten sammeln und dann alle auf einmal ablegen."
       },
@@ -579,7 +579,7 @@
       ],
       "seo": {
         "sl": {
-          "naslov": "Polica za vlečenje datotek za Windows – brezplačno",
+          "naslov": "Polica za vlečenje in odlaganje datotek za Windows – zastonj",
           "opis": "Brezplačna polica za povleci in spusti v Windows 10 in 11: med vlečenjem pomigaj z miško, zberi datoteke z več map in jih premakni ali kopiraj naenkrat."
         },
         "en": {
