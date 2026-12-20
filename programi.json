@@ -56,14 +56,6 @@
         "de": "Kostenlos"
       },
       "github_oznaka": "windows-update-extender-v",
-      "github_prenosna": "TrilobaUpdateExtender.exe",
-      "druga": {
-        "oznaka": {
-          "sl": "Prenosna različica (brez namestitve)",
-          "en": "Portable version (no install)",
-          "de": "Portable Version (ohne Installation)"
-        }
-      },
       "ikona": "ikone/windows-update-extender.png",
       "slike": [
         {
@@ -179,14 +171,6 @@
       },
       "ikona": "ikone/triloba-start.png",
       "github_oznaka": "triloba-start-v",
-      "github_prenosna": "TrilobaStart.exe",
-      "druga": {
-        "oznaka": {
-          "sl": "Prenosna različica (brez namestitve)",
-          "en": "Portable version (no install)",
-          "de": "Portable Version (ohne Installation)"
-        }
-      },
       "slike": [
         {
           "src": "slike/triloba-start/1-meni-start.png",
@@ -295,14 +279,6 @@
       },
       "ikona": "ikone/triloba-hub.png",
       "github_oznaka": "triloba-hub-v",
-      "github_prenosna": "TrilobaHub.exe",
-      "druga": {
-        "oznaka": {
-          "sl": "Prenosna različica (brez namestitve)",
-          "en": "Portable version (no install)",
-          "de": "Portable Version (ohne Installation)"
-        }
-      },
       "slike": [
         {
           "src": "slike/triloba-hub/1-okno.png",
@@ -411,14 +387,6 @@
       },
       "ikona": "ikone/triloba-desktop.png",
       "github_oznaka": "triloba-desktop-v",
-      "github_prenosna": "TrilobaDesktop.exe",
-      "druga": {
-        "oznaka": {
-          "sl": "Prenosna različica (brez namestitve)",
-          "en": "Portable version (no install)",
-          "de": "Portable Version (ohne Installation)"
-        }
-      },
       "slike": [
         {
           "src": "slike/triloba-desktop/1-skupine.png",
@@ -535,14 +503,6 @@
       },
       "ikona": "ikone/triloba-drop.png",
       "github_oznaka": "triloba-drop-v",
-      "github_prenosna": "TrilobaDrop.exe",
-      "druga": {
-        "oznaka": {
-          "sl": "Prenosna različica (brez namestitve)",
-          "en": "Portable version (no install)",
-          "de": "Portable Version (ohne Installation)"
-        }
-      },
       "slike": [
         {
           "src": "slike/triloba-drop/1-polica.png",
