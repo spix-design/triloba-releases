@@ -348,6 +348,127 @@
           "opis": "Kostenloser Tray-Hub für Windows 10 und 11: weniger Symbole im Infobereich, Autostart-Apps ein-/ausschalten, automatische Updates, Installation per Klick."
         }
       }
+    },
+    {
+      "id": "triloba-desktop",
+      "ime": "Triloba Desktop",
+      "novo": true,
+      "sistemi": [
+        "windows"
+      ],
+      "opis": {
+        "sl": "Sam razvrsti ikone na namizju v skupine – programe, dokumente, slike, igre – in skrbi, da namizje ostane urejeno. Skupine so klasični okvirji, zložljive vrstice ali kupčki, ki jih premikaš po namizju.",
+        "en": "Sorts the icons on your desktop into groups by itself – apps, documents, pictures, games – and keeps the desktop tidy. Groups can be classic frames, collapsible bars or stacks that you move around the desktop.",
+        "de": "Sortiert die Symbole auf dem Desktop selbstständig in Gruppen – Programme, Dokumente, Bilder, Spiele – und hält den Desktop aufgeräumt. Gruppen als klassische Rahmen, einklappbare Leisten oder Stapel, frei verschiebbar."
+      },
+      "lastnosti": {
+        "sl": [
+          "ob prvem zagonu sam razvrsti vse ikone v skupine (Pisarna, Oblikovanje, Splet, Razvoj, Igre, Dokumenti, Slike …)",
+          "trije videzi: klasične skupine, zložljive skupine in kupčki; vsaka skupina ima lahko svoj videz",
+          "skupine premikaš za naslovno vrstico in jim spreminjaš velikost na robu; poravnava na mrežo in zaklepanje položajev",
+          "ikone vlečeš iz skupine v skupino; program si zapomni, kam spada posamezna ikona",
+          "nove ikone na namizju gredo same v pravo skupino; lastna pravila po imenu, končnici, založniku ali poti",
+          "preimenovanje, barva in nove skupine z desnim klikom; tudi Koš in Ta računalnik",
+          "nobena datoteka se ne premakne ali izbriše – razvrščanje lahko kadar koli razveljaviš",
+          "vedno temen videz, Triloba Hub, samodejne posodobitve, slovenščina in angleščina"
+        ],
+        "en": [
+          "on first start it sorts all icons into groups by itself (Office, Design, Web, Development, Games, Documents, Pictures …)",
+          "three styles: classic groups, collapsible groups and stacks; each group can have its own style",
+          "move groups by their title bar and resize them at the edge; snap to grid and lock positions",
+          "drag icons from one group to another; it remembers where each icon belongs",
+          "new icons on the desktop go into the right group by themselves; your own rules by name, extension, publisher or path",
+          "rename, recolour and add groups with a right-click; Recycle Bin and This PC too",
+          "no file is ever moved or deleted – you can undo the sorting at any time",
+          "always dark, Triloba Hub, automatic updates, English and Slovenian"
+        ],
+        "de": [
+          "sortiert beim ersten Start alle Symbole selbstständig in Gruppen (Office, Design, Web, Entwicklung, Spiele, Dokumente, Bilder …)",
+          "drei Stile: klassische Gruppen, einklappbare Gruppen und Stapel; jede Gruppe kann ihren eigenen Stil haben",
+          "Gruppen an der Titelleiste verschieben und am Rand in der Größe ändern; Raster und Positionen sperren",
+          "Symbole von einer Gruppe in eine andere ziehen; das Programm merkt sich, wohin jedes Symbol gehört",
+          "neue Symbole auf dem Desktop landen von selbst in der richtigen Gruppe; eigene Regeln nach Name, Endung, Hersteller oder Pfad",
+          "Gruppen per Rechtsklick umbenennen, einfärben und hinzufügen; auch Papierkorb und Dieser PC",
+          "keine Datei wird verschoben oder gelöscht – die Sortierung lässt sich jederzeit rückgängig machen",
+          "immer dunkel, Triloba Hub, automatische Updates, Englisch und Slowenisch"
+        ]
+      },
+      "zahteve": {
+        "sl": "Windows 10 ali 11",
+        "en": "Windows 10 or 11",
+        "de": "Windows 10 oder 11"
+      },
+      "licenca": {
+        "sl": "Brezplačno",
+        "en": "Free",
+        "de": "Kostenlos"
+      },
+      "ikona": "ikone/triloba-desktop.png",
+      "github_oznaka": "triloba-desktop-v",
+      "github_prenosna": "TrilobaDesktop.exe",
+      "druga": {
+        "oznaka": {
+          "sl": "Prenosna različica (brez namestitve)",
+          "en": "Portable version (no install)",
+          "de": "Portable Version (ohne Installation)"
+        }
+      },
+      "slike": [
+        {
+          "src": "slike/triloba-desktop/1-skupine.png",
+          "opis": {
+            "sl": "Namizje, razvrščeno v skupine",
+            "en": "Desktop sorted into groups",
+            "de": "In Gruppen sortierter Desktop"
+          }
+        },
+        {
+          "src": "slike/triloba-desktop/2-zlozljive.png",
+          "opis": {
+            "sl": "Zložljive skupine",
+            "en": "Collapsible groups",
+            "de": "Einklappbare Gruppen"
+          }
+        },
+        {
+          "src": "slike/triloba-desktop/3-kupcki.png",
+          "opis": {
+            "sl": "Kupčki",
+            "en": "Stacks",
+            "de": "Stapel"
+          }
+        },
+        {
+          "src": "slike/triloba-desktop/4-prvi-zagon.png",
+          "opis": {
+            "sl": "Prvi zagon: izbira videza",
+            "en": "First start: choose a style",
+            "de": "Erster Start: Stil wählen"
+          }
+        },
+        {
+          "src": "slike/triloba-desktop/5-nastavitve.png",
+          "opis": {
+            "sl": "Nastavitve",
+            "en": "Settings",
+            "de": "Einstellungen"
+          }
+        }
+      ],
+      "seo": {
+        "sl": {
+          "naslov": "Urejanje ikon na namizju Windows – brezplačen program",
+          "opis": "Brezplačen program, ki sam razvrsti ikone na namizju Windows 10 in 11 v skupine. Urejeno namizje brez nereda – brezplačna alternativa za Fences."
+        },
+        "en": {
+          "naslov": "Organize Windows Desktop Icons – Free Fences Alternative",
+          "opis": "Free desktop organizer that automatically sorts your Windows desktop icons into groups, collapsible fences or stacks. A free Stardock Fences alternative."
+        },
+        "de": {
+          "naslov": "Desktop-Symbole in Windows 11 & 10 ordnen – kostenlos",
+          "opis": "Kostenloser Desktop-Organizer: sortiert Desktop-Symbole in Windows 10 und 11 automatisch in Gruppen, Klappleisten oder Stapel. Gratis Fences-Alternative."
+        }
+      }
     }
   ]
 }
