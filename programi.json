@@ -130,7 +130,8 @@
           "razširjen meni za izklop (tudi ponovni zagon v BIOS)",
           "samodejna varnostna kopija postavitve, tudi na NAS",
           "samodejne posodobitve, Triloba Hub, slovenščina in angleščina",
-          "deluje skupaj s StartAllBackom (njegov gumb Start odpre Triloba Start)"
+          "deluje skupaj s StartAllBackom (njegov gumb Start odpre Triloba Start)",
+          "barve ploščic in skupin: 48 barv Windows ali svoja barva z drsniki RGB"
         ],
         "en": [
           "tiles in four sizes and coloured groups; drag tiles and whole groups to move them",
@@ -143,7 +144,8 @@
           "extended power menu (incl. restart into BIOS)",
           "automatic layout backup, also to a NAS",
           "automatic updates, Triloba Hub, English and Slovenian",
-          "works together with StartAllBack (its Start button opens Triloba Start)"
+          "works together with StartAllBack (its Start button opens Triloba Start)",
+          "tile and group colours: 48 Windows colours or your own with RGB sliders"
         ],
         "de": [
           "Kacheln in vier Größen und farbige Gruppen; Kacheln und ganze Gruppen per Drag & Drop verschieben",
@@ -156,7 +158,8 @@
           "erweitertes Ein/Aus-Menü (auch Neustart ins BIOS)",
           "automatische Sicherung des Layouts, auch auf ein NAS",
           "automatische Updates, Triloba Hub, Englisch und Slowenisch",
-          "funktioniert zusammen mit StartAllBack (dessen Start-Schaltfläche öffnet Triloba Start)"
+          "funktioniert zusammen mit StartAllBack (dessen Start-Schaltfläche öffnet Triloba Start)",
+          "Kachel- und Gruppenfarben: 48 Windows-Farben oder eigene Farbe mit RGB-Reglern"
         ]
       },
       "zahteve": {
