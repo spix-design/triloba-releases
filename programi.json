@@ -137,8 +137,8 @@
           "nedavno nameščeni programi in nedavne datoteke",
           "razširjen meni za izklop (tudi ponovni zagon v BIOS)",
           "samodejna varnostna kopija postavitve, tudi na NAS",
-          "nastavitve Windows: polni meni ob desnem kliku, opravilna vrstica brez združevanja …",
-          "samodejne posodobitve, Triloba Hub, slovenščina in angleščina"
+          "samodejne posodobitve, Triloba Hub, slovenščina in angleščina",
+          "deluje skupaj s StartAllBackom (njegov gumb Start odpre Triloba Start)"
         ],
         "en": [
           "tiles in four sizes and coloured groups; drag tiles and whole groups to move them",
@@ -150,8 +150,8 @@
           "recently added apps and recent files",
           "extended power menu (incl. restart into BIOS)",
           "automatic layout backup, also to a NAS",
-          "Windows tweaks: full right-click menu, uncombined taskbar buttons …",
-          "automatic updates, Triloba Hub, English and Slovenian"
+          "automatic updates, Triloba Hub, English and Slovenian",
+          "works together with StartAllBack (its Start button opens Triloba Start)"
         ],
         "de": [
           "Kacheln in vier Größen und farbige Gruppen; Kacheln und ganze Gruppen per Drag & Drop verschieben",
@@ -163,8 +163,8 @@
           "zuletzt installierte Apps und zuletzt verwendete Dateien",
           "erweitertes Ein/Aus-Menü (auch Neustart ins BIOS)",
           "automatische Sicherung des Layouts, auch auf ein NAS",
-          "Windows-Einstellungen: vollständiges Kontextmenü, nicht gruppierte Taskleistenschaltflächen …",
-          "automatische Updates, Triloba Hub, Englisch und Slowenisch"
+          "automatische Updates, Triloba Hub, Englisch und Slowenisch",
+          "funktioniert zusammen mit StartAllBack (dessen Start-Schaltfläche öffnet Triloba Start)"
         ]
       },
       "zahteve": {
